@@ -574,25 +574,7 @@
         }
       ]
     },
-    {
-      "id": "neurips-2026",
-      "section": "테크·산업",
-      "tag": "AI 학회",
-      "start": "2026-12-06",
-      "end": "2026-12-12",
-      "time_label": "본회의 12.08–12.10",
-      "title": "NeurIPS 2026 (세계 최대 AI 학회)",
-      "host": "NeurIPS",
-      "place": "호주 시드니 · 애틀랜타·파리 위성행사 12.09–12.13",
-      "fee": "등록 조건은 공식 안내 확인",
-      "status": "confirmed",
-      "links": [
-        {
-          "type": "주최 측 안내",
-          "url": "https://neurips.cc/Conferences/2026/Dates"
-        }
-      ]
-    },
+
     {
       "id": "school-mission-10",
       "section": "종교·선교",
