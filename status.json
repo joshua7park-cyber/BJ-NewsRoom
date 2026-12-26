@@ -1,0 +1,28 @@
+{
+  "finished_at": "2026-12-26T18:51+09:00",
+  "result": "success",
+  "failed_step": null,
+  "steps": {
+    "gate": "success",
+    "tests": "success",
+    "js": "success",
+    "links": "success",
+    "upload": "success",
+    "deployment": "success",
+    "public": "success"
+  },
+  "event": "workflow_run",
+  "run_url": "https://github.com/joshua7park-cyber/BJ-NewsRoom/actions/runs/51930542636",
+  "commit": "9aac5ab99bc57bd3af330037ad37bcf38c2c0ea0",
+  "edition_date": "2026-12-26",
+  "published_at": "2026-12-26T06:44:30+09:00",
+  "links": {
+    "checked_at": "2026-12-26T18:50+09:00",
+    "total": 43,
+    "ok": 43,
+    "blocked": 0,
+    "broken": 0,
+    "problems": []
+  },
+  "broken_links": []
+}
