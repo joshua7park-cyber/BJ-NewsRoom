@@ -744,8 +744,8 @@
   ],
   "held": [
     {
-      "title": "12월 30일자 주요 신문 1면",
-      "reason": "미디어오늘 아침신문 솎아보기가 편집 마감 전까지 올라오지 않아 1면 제목을 확인하지 못했습니다."
+      "title": "12월 30일자 나머지 신문 1면",
+      "reason": "미디어오늘 아침신문 솎아보기에서 1면 제목이 확인된 곳은 조선·중앙·경향 3곳뿐입니다."
     },
     {
       "title": "후티 \"사우디 공격에 28명 사망\" 주장",
@@ -756,5 +756,21 @@
       "reason": "트럼프 대통령이 1단계라고만 밝혔고 구체적 후속 계획은 확인되지 않았습니다."
     }
   ],
-  "frontpages": null
+  "frontpages": [
+    {
+      "paper": "조선일보",
+      "headline": "민심 대신 ‘내 편’에 SOS 친 대통령",
+      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339439"
+    },
+    {
+      "paper": "중앙일보",
+      "headline": "대통령 “돌멩이 도움 필요”…대놓고 친명 총결집 요청",
+      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339439"
+    },
+    {
+      "paper": "경향신문",
+      "headline": "이 대통령 “돌멩이의 도움 필요한 때”",
+      "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339439"
+    }
+  ]
 }
