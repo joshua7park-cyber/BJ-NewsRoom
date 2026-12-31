@@ -45,9 +45,9 @@
   "news": [
     {
       "section": "domestic",
-      "title": "트럼프 좋고 \"미국은 불량배\"…철저히 무시당한 한국, 왜? - JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5hNjBwZXVmTENILW5WRmx1UWFwSGFGQ29naU4tZ0otUHVKZlEwYmlfVGdDRmdEbHVSeG0wTXFqbkxTaUU5YktxWkhfTHlNTzQtMGZ0Yg?oc=5",
-      "date": "2026-12-30T10:25:00+00:00",
+      "title": "JTBC 뉴스 - JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFBHcmk5cHhhRzJwMGx3TGpjM2EyWGx3SnB4SkxsN0Ixd2FoS3dPOUNWLXVkSU5QVGdqNTM5dw?oc=5",
+      "date": "2026-12-31T14:18:10+00:00",
       "source": "JTBC",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
@@ -75,8 +75,22 @@
       "section": "domestic",
       "title": "뉴스데스크 - MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9JaE5QT01BdVZ2OG1pazBPTGZpU3lDT21PN1hHOFBIWlRBYWVBSTNRejFnT2hKSXhEMW1jZjkxek0weWJwcHlqSmZtY01pTF9DZEVvRW1B?oc=5",
-      "date": "2026-12-31T13:38:28+00:00",
+      "date": "2026-12-31T21:00:43+00:00",
       "source": "MBC 뉴스",
+      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
+      "insight": "자동 생성된 분석 없음",
+      "verification_status": "자동 수집 · 원문 사실검증 전",
+      "verification_level": "indexed",
+      "kind": "news",
+      "original_url": null,
+      "link_type": "aggregator"
+    },
+    {
+      "section": "domestic",
+      "title": "[속보] 김정은 \"한국 무조건 배척…국경선 공사 마치면 충돌 위험 낮아져\" - SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jTFdvOGh1QU5XRW5ST0RyZVpFWEF4T2VYMVlsT3FMTnFyd2pEdVo0cGd1U09qbXQtNjF2QVpPZE9YRlJDMDduSXVjRURFTG1vQlVmREU5Ui1QZmRpUENmdnBtODcyOG1PX1E?oc=5",
+      "date": "2026-12-29T21:58:53+00:00",
+      "source": "SBS 뉴스",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
       "verification_status": "자동 수집 · 원문 사실검증 전",
@@ -119,6 +133,34 @@
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlJBWFR4dHdpY25zcGNyUXRyZ3diTzJFVHJsNHRVRkhrQUgxeHl3T1RaMUxRMkJVRkxRak9FNE16Wnp0UkJ6UDAyWmpNWEFGTDFZZl9SbVYtc2VNYm10NEdNR2NMWTNlLUVGSjlDcGdZVVVLMzRnaEF0VC1PYjRUcjhCNFY3b1NWWG01aw?oc=5",
       "date": "2026-12-31T02:00:38+00:00",
       "source": "YTN 사이언스",
+      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
+      "insight": "자동 생성된 분석 없음",
+      "verification_status": "자동 수집 · 원문 사실검증 전",
+      "verification_level": "indexed",
+      "kind": "news",
+      "original_url": null,
+      "link_type": "aggregator"
+    },
+    {
+      "section": "domestic",
+      "title": "[자막뉴스] \"탄핵반대 집회 참여 학생 파악해달라\"…교사 단톡방 공지에 '사찰 의혹' - m.news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc2VxaEU1Wm5zbk5kWm1SUkRhTGR2S01icEtHNUtGOU92SFpTeGlHUGE5SjNjdUdiRFB4N0NDck1lN0xCNS0zV1pFMGNlaTJzT2sxcS1LbE9QaTBxRXNVM2ZJak9TbzJHLUN2Y1daMnF6Mzl4ZzNLODgxVlNLVGdha05oVFFCeWFvYWN2SHhIQ1lhbUJNeURqQTNKaFY0ZXNJSUtTWmpHaXByaXB0clE?oc=5",
+      "date": "2026-12-29T07:12:19+00:00",
+      "source": "m.news.sbs.co.kr",
+      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
+      "insight": "자동 생성된 분석 없음",
+      "verification_status": "자동 수집 · 원문 사실검증 전",
+      "verification_level": "indexed",
+      "kind": "news",
+      "original_url": null,
+      "link_type": "aggregator"
+    },
+    {
+      "section": "domestic",
+      "title": "길가다가 한국남자들이 새한테 돌던지는거 봤는데 한국남자도 살처분 해야겠네요 - news.sbs.co.kr",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mUWt4dmUwODEwWHdnSW5mUTV4YUgtR2N2UTJsSUlsT0hNMGgyWkpNRDQ5aDNUSjVraktfUkFzaWlhb0FsNm5JamdhRkItYjRnYkM0ZFByU0FfZGVBWGszWlJB?oc=5",
+      "date": "2026-12-31T02:43:09+00:00",
+      "source": "news.sbs.co.kr",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
       "verification_status": "자동 수집 · 원문 사실검증 전",
@@ -199,9 +241,9 @@
     },
     {
       "section": "domestic",
-      "title": "[신년사] 류진 한경협 회장 \"기업 혁신이 국민 모두의 기회로 이어져야\" - 매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5OajZxcVk5MjRrWDFBajNSQmVPd1FxejdBMUotQjBMVGhjUndlamVLcjdFLUxYVTNWRk5rZUwtZTlDaGE0SXQ2V0JpYkZScHNJWFE?oc=5",
-      "date": "2026-12-29T03:00:29+00:00",
+      "title": "새해 한국 경제, 반도체 날개 달고 4% 성장 내다본다 - 매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vLUpIVVZ5b1U3dHE0UFVhalN3T28tMUMzeXoyVEN4dTB2ellDaEZDOG5vU05Ya094SUxqa245bVRyeXVLNlF2SzBFTHNIb25lSkE?oc=5",
+      "date": "2026-12-31T20:35:03+00:00",
       "source": "매일경제 마켓",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
@@ -217,48 +259,6 @@
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4c3dGdGUwcUhqNHBhMjFzcEhDc0kyZDdUNGhfWm9GWUtTUVpDeWJkdzNCMzh0cC1tcS1YQXl3LTg3S1JPSnpJVENOT1ByUE5ZclHSAVNBVV95cUxOalVMZ1drY25mWUtXMnhFZHNQWEFESU9UbTNBcUtZZmtNeXF0Rmd5anFsTkxuLWtjRHpadGx1SGYySk9lUm9RWFVzSG1pUGljaXZHZw?oc=5",
       "date": "2026-12-29T09:23:03+00:00",
       "source": "서울경제",
-      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
-      "insight": "자동 생성된 분석 없음",
-      "verification_status": "자동 수집 · 원문 사실검증 전",
-      "verification_level": "indexed",
-      "kind": "news",
-      "original_url": null,
-      "link_type": "aggregator"
-    },
-    {
-      "section": "domestic",
-      "title": "‘삼전·닉스’ 다음은?… 증권가가 꼽은 새해 승부처[새해 증시전략] - 서울신문",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sUzF3OHpUQVpaYklXR1BfNllfUmVGUkFITHEyRjJVXzdWWjFob1JUTzkxOXd6Mm9KY0JFWDBSenB6d1pORnRNaEl0eFdFYzNocU8xUTZ5YlJZMGItVko5U09fX1N1RFd3ckFZSHljMA?oc=5",
-      "date": "2026-12-31T07:38:41+00:00",
-      "source": "서울신문",
-      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
-      "insight": "자동 생성된 분석 없음",
-      "verification_status": "자동 수집 · 원문 사실검증 전",
-      "verification_level": "indexed",
-      "kind": "news",
-      "original_url": null,
-      "link_type": "aggregator"
-    },
-    {
-      "section": "domestic",
-      "title": "9천피 찍고 반토막…롤러코스터 탄 올해 한국 증시 - 연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KZVNnWDhCRWFGaFMxOG8zU204WlpHaFpnNEVIV08wWExQeDZZSnRFVXBXQkxHZmJUMXFvU3NwcmtjZ2lPY3dxb1hMbWNNcUFsc1NBYkZfeVdKeTVKRE1MS9IBYEFVX3lxTE1KZVNnWDhCRWFGaFMxOG8zU204WlpHaFpnNEVIV08wWExQeDZZSnRFVXBXQkxHZmJUMXFvU3NwcmtjZ2lPY3dxb1hMbWNNcUFsc1NBYkZfeVdKeTVKRE1MSw?oc=5",
-      "date": "2026-12-30T15:49:19+00:00",
-      "source": "연합뉴스",
-      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
-      "insight": "자동 생성된 분석 없음",
-      "verification_status": "자동 수집 · 원문 사실검증 전",
-      "verification_level": "indexed",
-      "kind": "news",
-      "original_url": null,
-      "link_type": "aggregator"
-    },
-    {
-      "section": "domestic",
-      "title": "한국공학대, 반월시화산단 기업 100곳에 '1사-1교수' 시범 도입 - 전자신문",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAxMkg2OVZQdmpZMDRBVGQzcEtLcGYzd1BWNzBtRmRCb1dQaXVZcTY4QlNkakJfMFBQTEF3aXY0OGxjVjk5eExrVmVaNmpfZw?oc=5",
-      "date": "2026-12-31T05:40:57+00:00",
-      "source": "전자신문",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
       "verification_status": "자동 수집 · 원문 사실검증 전",
@@ -465,6 +465,20 @@
     },
     {
       "section": "science",
+      "title": "국민성장펀드 지원 대상 우주항공·양자까지 확대…14대 첨단전략산업 육성 - 뉴시스",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE85QkdsWlIwbWxQSE8zVnJlV0lWbjF3dmhCLWdDNVVDSXdXMlpqY21odVIzT21WdGZtNjk4aDRtMHpLX1FSc1hHTWdlaVhqZGxIaWhacUo2Q3lLTmRDUVh6ZdIBeEFVX3lxTFBYMm9RdjFjZzAtS3dtYXo1NE1tRXdTeWdSTDRCOUdPaHc3cUpwaDFYbGxnbENxMzhzRmxpTnB6SkR1bEhEbjJmYUlUUzBtN2otOUljZlNYcW1mcDkwOEJETGExQlJ1OHQ4R1FFMDZwd1c4djJvSEhkNg?oc=5",
+      "date": "2026-12-29T04:53:44+00:00",
+      "source": "뉴시스",
+      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
+      "insight": "자동 생성된 분석 없음",
+      "verification_status": "자동 수집 · 원문 사실검증 전",
+      "verification_level": "indexed",
+      "kind": "news",
+      "original_url": null,
+      "link_type": "aggregator"
+    },
+    {
+      "section": "science",
       "title": "국민성장펀드 내년부터 우주항공·양자산업 지원 - 이데일리",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQX0JPMDRaNnRvMW9kcHVSbzVaRVhoY05IUlM0NEF2Z1RWcXI3cHZqLUNaMjQxMHlLWkFnU09yNjVGNW56MkxIMHhURGg1OW5JRGRCYTc1aEVsQnVONlJkeHdDcE1GR3V6dUJiRUtuQ2hvcnI0eDhUdmhJdGVLOTVMaQ?oc=5",
       "date": "2026-12-29T04:58:53+00:00",
@@ -493,10 +507,10 @@
     },
     {
       "section": "science",
-      "title": "국민성장펀드 첫해 34.7조 지원… 내년엔 40조로 확대 - 한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hU0VHT3VOdXVEYmlBTl9seVBaaHI4T19WWEt4NW03RE1lWWdTRU9ubEZoSk9wYnc4NzRxNVJIWGxrV0FmWXpTTVlQbFRUYkdmcmNBbE9xaVFxZjJuakE1V181akRNak84UUI0VHhB0gFzQVVfeXFMUDZsMmZUN010OXBYeU91SlJZR3pwU0d6NUthNmtSbDlzN1BVZGRyZElVNTZBeGItSzlqaXdMUXlJLVYzOGtVeUtXd0dacFVaSHEydGhrbjBqbGZieHBYWGRiZzB1TjNMTVRVamRuS24xLU5VSQ?oc=5",
-      "date": "2026-12-29T07:49:00+00:00",
-      "source": "한국일보",
+      "title": "국민성장펀드, 우주항공·양자산업 지원…대상 14개로 확대 - 뉴스웍스",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wZDJhZm9CUzU3WHY4SDZWX01iWnMtRHRWQmNfNHdndkczQ0RxMkRJNmtIQ3d2SEVqa1R3czdzVnFld2daQWhDQVd3MnRBUGpYZmFyY3NNQ0tYb3BoQnFUWDZvUGhjQUkwbHVXejMtUdIBc0FVX3lxTE5ra093bEIxZWRrMU10ZUJYaGNRampFWlcwVTY2MVI5aUZwVEpkbjhRNXd5bW8wZnIwbzJBOTgzcUozSXNHeTE0TGU2MnVhNkVyazFCa0EwckZZZUF1LXMxLXZ6V3FIUmFySjlfc2dDZkN6cnM?oc=5",
+      "date": "2026-12-29T05:33:10+00:00",
+      "source": "뉴스웍스",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
       "verification_status": "자동 수집 · 원문 사실검증 전",
@@ -507,10 +521,10 @@
     },
     {
       "section": "science",
-      "title": "국민성장펀드, 우주항공·양자산업 지원…대상 14개로 확대 - 뉴스웍스",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0wZDJhZm9CUzU3WHY4SDZWX01iWnMtRHRWQmNfNHdndkczQ0RxMkRJNmtIQ3d2SEVqa1R3czdzVnFld2daQWhDQVd3MnRBUGpYZmFyY3NNQ0tYb3BoQnFUWDZvUGhjQUkwbHVXejMtUdIBc0FVX3lxTE5ra093bEIxZWRrMU10ZUJYaGNRampFWlcwVTY2MVI5aUZwVEpkbjhRNXd5bW8wZnIwbzJBOTgzcUozSXNHeTE0TGU2MnVhNkVyazFCa0EwckZZZUF1LXMxLXZ6V3FIUmFySjlfc2dDZkN6cnM?oc=5",
-      "date": "2026-12-29T05:33:10+00:00",
-      "source": "뉴스웍스",
+      "title": "국민성장펀드 첫해 34.7조 지원… 내년엔 40조로 확대 - 한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9hU0VHT3VOdXVEYmlBTl9seVBaaHI4T19WWEt4NW03RE1lWWdTRU9ubEZoSk9wYnc4NzRxNVJIWGxrV0FmWXpTTVlQbFRUYkdmcmNBbE9xaVFxZjJuakE1V181akRNak84UUI0VHhB0gFzQVVfeXFMUDZsMmZUN010OXBYeU91SlJZR3pwU0d6NUthNmtSbDlzN1BVZGRyZElVNTZBeGItSzlqaXdMUXlJLVYzOGtVeUtXd0dacFVaSHEydGhrbjBqbGZieHBYWGRiZzB1TjNMTVRVamRuS24xLU5VSQ?oc=5",
+      "date": "2026-12-29T07:49:00+00:00",
+      "source": "한국일보",
       "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
       "insight": "자동 생성된 분석 없음",
       "verification_status": "자동 수집 · 원문 사실검증 전",
@@ -548,20 +562,6 @@
       "link_type": "aggregator"
     },
     {
-      "section": "science",
-      "title": "국민성장펀드, 우주항공·양자산업까지 지원…내년 40조원 조성 - 메디컬투데이",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0WW1Eb196dHM4NXhlSGpXZkduSEtvb3h1cGppZVFSYmItUTZCaklZY29CbmhVdURsdWZidGV0cktmWmdhLWFqb0U2SWRPSElla1Vfb0ZvTzViNjdiVWxqMmx0SmRaZnFCUk83bA?oc=5",
-      "date": "2026-12-29T05:57:16+00:00",
-      "source": "메디컬투데이",
-      "summary": "RSS에 공개된 제목을 표시합니다. 원문에서 본문과 사실관계를 확인하세요.",
-      "insight": "자동 생성된 분석 없음",
-      "verification_status": "자동 수집 · 원문 사실검증 전",
-      "verification_level": "indexed",
-      "kind": "news",
-      "original_url": null,
-      "link_type": "aggregator"
-    },
-    {
       "section": "ai",
       "title": "배운 것은 내 업무에, 남는 것은 우리 회사에. - 캐어유 뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96LWFRTk01c3MzZzR6bGdLWlZGUXJHbW5IV1R2OXhUMFBnQzZKZkxvTFktdGRkQkstYWxFVEFqbFVHMlA2REpKN2RRYTN5ci1pdzVMVTFoMXNsWVViUGpkMzk2SEY3QWNvSFpNbU13?oc=5",
@@ -588,24 +588,13 @@
     "ai": 1,
     "ai_events": 0
   },
-  "errors": [
-    {
-      "section": "domestic",
-      "query": "site:news.sbs.co.kr 한국 주요 뉴스",
-      "error": "HTTP Error 429: Too Many Requests"
-    },
-    {
-      "section": "mission",
-      "query": "global Christian mission church ethics",
-      "error": "HTTP Error 429: Too Many Requests"
-    }
-  ],
+  "errors": [],
   "status": {
     "level": "auto_indexed_not_fact_checked",
     "kbs_broadcast_verified": false,
     "minimum_5_verified_per_section": false,
     "note": "자동 RSS 수집 결과는 편집 검증 뉴스가 아닙니다. KBS 뉴스9 방송 대조는 별도 검증이 필요합니다."
   },
-  "built_at": "2026-12-31T16:21:08.904006+00:00",
-  "stale_after": "2026-12-31T19:21:08.904006+00:00"
+  "built_at": "2026-12-31T22:38:22.804454+00:00",
+  "stale_after": "2027-01-01T01:38:22.804454+00:00"
 }
